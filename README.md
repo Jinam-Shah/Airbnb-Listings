@@ -4,7 +4,7 @@ A responsive web application that displays AirBNB listings using JavaScript, DOM
 
 ## Live Demo
 
-**GitHub Pages:** https://github.com/Jinam-Shah/Airbnb-Listings
+**GitHub Pages:** https://jinam-shah.github.io/Airbnb-Listings/
 
 ## Project Overview
 
